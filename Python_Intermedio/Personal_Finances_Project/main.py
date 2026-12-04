@@ -1,6 +1,10 @@
 from gui_interface import draw_login_window, draw_main_window
 from finance_manager import AdmFinance
+<<<<<<< HEAD
 from data_persistence import load_data
+=======
+from data_percistence import load_data
+>>>>>>> origin/main
 
 def main():
     gestor_activo = AdmFinance()

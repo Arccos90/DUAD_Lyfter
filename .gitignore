@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Archivos de caché de Python
 __pycache__/
 *.pyc
@@ -5,3 +6,9 @@ __pycache__/
 # Archivos sensibles de la App de Finanzas
 Python_Intermedio/Personal_Finances_Project/credentials.json
 Python_Intermedio/Personal_Finances_Project/finance_data.json
+=======
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+>>>>>>> origin/main
